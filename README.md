@@ -86,4 +86,3 @@ The system processes resumes, extracts relevant skills and experience, clusters 
 
 ![Cluster Distribution](screenshots/cluster-distribution.png)
 
-Testing GitHub change detection
