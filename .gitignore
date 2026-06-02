@@ -3,7 +3,6 @@
 
 *.pkl
 *.npy
-
 processed_resume.csv
 
 .vscode/
