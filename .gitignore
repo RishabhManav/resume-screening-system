@@ -1,0 +1,12 @@
+**pycache**/
+*.pyc
+
+*.pkl
+*.npy
+
+processed_resume.csv
+
+.vscode/
+.idea/
+
+.DS_Store
