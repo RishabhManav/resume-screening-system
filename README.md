@@ -72,3 +72,18 @@ The system processes resumes, extracts relevant skills and experience, clusters 
 * Streamlit Web Interface
 * Advanced Skill Ontologies
 * Real-time Recommendation Engine
+## Results
+
+### Recommendation Output
+
+![Recommendation Output](screenshots/terminal-output.png)
+
+### Score Distribution
+
+![Score Distribution](screenshots/score-distribution.png)
+
+### Cluster Distribution
+
+![Cluster Distribution](screenshots/cluster-distribution.png)
+
+Testing GitHub change detection
